@@ -17,9 +17,9 @@ TODAY = datetime.datetime.now(zoneinfo.ZoneInfo('Europe/Madrid')).date().isoform
 FOOT_LINK = f'<br><strong>Invierno:</strong> <a href="{HUB}">{HUB_NAME}</a>'
 BASE_TIPS = [('¿Merece la pena usar el aire acondicionado como calefacción?', '/blog/calefaccion-con-aire-acondicionado/')]
 
-PRICES = '''<h2>Precios de aire acondicionado instalado en {c}</h2>
-<ul><li><strong>Haier</strong>: desde 700 € instalado.</li><li><strong>Daikin</strong>: desde 900 € instalado.</li><li><strong>Mitsubishi</strong>: desde 1.040 € instalado.</li><li>Equipo adicional: +200 €. Retirada del equipo antiguo: +80 €.</li></ul>
-<p>Precios para una habitación de hasta 20 m², IVA no incluido y sin coste de desplazamiento a {c}. Si quieres usarlo también como calefacción, dínoslo y te recomendamos un modelo con bomba de calor. Calcula tu caso en la <a href="/#calculadora">calculadora de presupuesto</a>.</p>
+PRICES = '''<h2>Precio de instalación de aire acondicionado en {c}</h2>
+<ul><li><strong><strong>Instalación básica de un split 1x1</strong>: 250 € + IVA (302,50 € con IVA).</li><li><strong><strong>Equipo</strong>: según la marca y el modelo que elijas (Haier, Daikin, Mitsubishi…).</li><li><strong><strong>Garantía</strong>: 2 años en la instalación.</li><li>Si necesitas más de un equipo o retirar el antiguo, lo verás en el presupuesto antes de empezar.</li></ul>
+<p>Sin coste de desplazamiento a {c}; el equipo se presupuesta aparte según el modelo que elijas. Si quieres usarlo también como calefacción, dínoslo y te recomendamos un modelo con bomba de calor.</p>
 <h2>Cómo trabajamos en {c}</h2>
 <ul><li><strong>Nos escribes</strong> por WhatsApp o llamada y nos cuentas qué necesitas.</li><li><strong>Presupuesto en 24h</strong>, con visita a tu casa o por fotos.</li><li><strong>Instalación en 48-72h</strong>, dejando todo limpio y funcionando.</li><li><strong>2 años de garantía</strong> e instalación certificada según el RITE.</li></ul>'''
 
@@ -90,7 +90,7 @@ def build_hub(reg):
     svc, gal = city_sections()
     faqs = [('¿El aire acondicionado sirve de calefacción?', 'Sí, si es bomba de calor. La mayoría de splits actuales lo son: si en el mando tienes el modo calor (un sol), el tuyo también calienta.'),
             ('¿Trabajáis en invierno?', 'Sí. En invierno instalamos, reparamos y revisamos equipos igual que en verano, y suele ser más fácil darte cita rápida.'),
-            ('¿Cuánto cuesta instalar aire acondicionado en Madrid?', 'Desde 700 € instalado (Haier), 900 € (Daikin) o 1.040 € (Mitsubishi) para una habitación de hasta 20 m², IVA no incluido.'),
+            ('¿Cuánto cuesta instalar aire acondicionado en Madrid?', 'Instalación básica de un split 1x1: 250 € + IVA (302,50 € con IVA); el equipo se presupuesta aparte según el modelo que elijas.'),
             ('¿Mi aire no calienta bien, qué hago?', 'Revisa que el mando esté en modo calor y limpia los filtros. Si sigue igual, escríbenos por WhatsApp y lo revisamos.')]
     lds = [{"@context": "https://schema.org", "@type": "Service", "name": HUB_NAME,
             "serviceType": "Instalación, reparación y mantenimiento de aire acondicionado con bomba de calor",
@@ -113,7 +113,7 @@ def build_hub(reg):
             + (link_grid_section('Zonas de Madrid donde trabajamos este invierno', zones(reg)) if zones(reg) else '')
             + link_grid_section('Consejos de invierno', tips(reg)) + gal + FAQ_SEC.format(faq_html(faqs)) + '\n</main>')
     build(CITY_TEMPLATE, HUB, 'Calefacción con Aire Acondicionado en Madrid | Bomba de Calor | YJV Clima',
-          'Calefacción con aire acondicionado y bomba de calor en Madrid y alrededores: instalación desde 700 €, reparación y mantenimiento. Presupuesto gratis en 24h.',
+          'Calefacción con aire acondicionado y bomba de calor en Madrid y alrededores: instalación básica desde 250 € + IVA, reparación y mantenimiento. Presupuesto gratis en 24h.',
           'website', lds, main)
 
 
