@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Tienda de aire acondicionado | YJV Clima y Confort</title>
+  <meta name="description" content="Compara equipos split, multisplit y por conductos en Madrid. Consulta precios con IVA y solicita tu pedido a YJV Clima y Confort.">
+  <link rel="canonical" href="https://yjvclimayconfort.es/tienda/">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="stylesheet" href="/portada/styles.css?v=2">
+  <link rel="stylesheet" href="tienda.css">
+  <script src="tienda.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="/" aria-label="Volver a la web de YJV Clima y Confort">
+        <img src="/portada/assets/yjv.png" width="42" height="42" alt="">
+        <span>Clima y Confort<small>Volver al inicio</small></span>
+      </a>
+      <button class="button button-primary" id="open">Carrito (0)</button>
+    </div>
+  </header>
+  <main class="wrap">
+    <h1>Aire acondicionado</h1>
+    <p>Precios de equipos con IVA incluido. Transporte e instalación se presupuestan aparte.</p>
+    <div class="filters">
+      <select id="type" aria-label="Tipo de equipo">
+        <option value="">Todos los tipos</option>
+        <option value="split">Split de pared</option>
+        <option value="multi">Multisplit</option>
+        <option value="conductos">Conductos</option>
+      </select>
+      <select id="brand" aria-label="Marca"><option value="">Todas las marcas</option></select>
+      <input type="search" id="search" placeholder="Modelo o frigorías" aria-label="Buscar modelo o frigorías">
+      <select id="sort" aria-label="Orden">
+        <option value="">Destacados</option>
+        <option value="asc">Menor precio</option>
+        <option value="desc">Mayor precio</option>
+      </select>
+    </div>
+    <div class="bar"><strong id="count" role="status">Cargando equipos…</strong><button id="reset">Limpiar filtros</button></div>
+    <p class="note">Fotos orientativas de cada serie. Confirmamos modelo, disponibilidad y entrega por WhatsApp.</p>
+    <section id="products" aria-label="Equipos"></section>
+    <noscript>Activa JavaScript para ver el catálogo.</noscript>
+    <p>¿Necesitas ayuda para elegir? <a href="tel:+34643153338">Llama al 643 153 338</a></p>
+  </main>
+  <dialog aria-labelledby="heading">
+    <div class="bar"><h2 id="heading">Tu carrito</h2><button id="close">Cerrar</button></div>
+    <div id="lines"></div>
+    <strong id="total"></strong>
+    <p class="note">IVA incluido. Confirmaremos existencias, precio final, transporte e instalación antes de formalizar el pedido.</p>
+    <a class="button button-primary" id="order" target="_blank" rel="noopener">Solicitar por WhatsApp</a>
+  </dialog>
+</body>
+</html>

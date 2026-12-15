@@ -1,0 +1,833 @@
+[
+  {
+    "brand": "Daikin",
+    "series": "Sensira",
+    "type": "Split de pared",
+    "model": "TXF25F",
+    "capacity": 2150,
+    "wifi": true,
+    "image": 0,
+    "price": 66792
+  },
+  {
+    "brand": "Daikin",
+    "series": "Sensira",
+    "type": "Split de pared",
+    "model": "TXF35F",
+    "capacity": 3000,
+    "wifi": true,
+    "image": 0,
+    "price": 72358
+  },
+  {
+    "brand": "Daikin",
+    "series": "Sensira",
+    "type": "Split de pared",
+    "model": "TXF42F",
+    "capacity": 3600,
+    "wifi": true,
+    "image": 0,
+    "price": 105058
+  },
+  {
+    "brand": "Daikin",
+    "series": "Sensira",
+    "type": "Split de pared",
+    "model": "TXF50F",
+    "capacity": 4300,
+    "wifi": true,
+    "image": 0,
+    "price": 136367
+  },
+  {
+    "brand": "Daikin",
+    "series": "Sensira",
+    "type": "Split de pared",
+    "model": "TXF60F",
+    "capacity": 5100,
+    "wifi": true,
+    "image": 0,
+    "price": 176721
+  },
+  {
+    "brand": "Daikin",
+    "series": "Sensira",
+    "type": "Split de pared",
+    "model": "TXF71F",
+    "capacity": 6000,
+    "wifi": true,
+    "image": 0,
+    "price": 198706
+  },
+  {
+    "brand": "Daikin",
+    "series": "Sensira",
+    "type": "Multisplit",
+    "model": "2MXF40A + CTXF25F + CTXF25F",
+    "capacity": 0,
+    "wifi": true,
+    "image": 0,
+    "price": 173938
+  },
+  {
+    "brand": "Daikin",
+    "series": "Sensira",
+    "type": "Multisplit",
+    "model": "2MXF40A + CTXF35F + CTXF25F",
+    "capacity": 0,
+    "wifi": true,
+    "image": 0,
+    "price": 176025
+  },
+  {
+    "brand": "Daikin",
+    "series": "Sensira",
+    "type": "Multisplit",
+    "model": "2MXF50A + CTXF35F + CTXF35F",
+    "capacity": 0,
+    "wifi": true,
+    "image": 0,
+    "price": 187157
+  },
+  {
+    "brand": "Daikin",
+    "series": "Sensira",
+    "type": "Multisplit",
+    "model": "2MXF52A + CTXF35F + CTXF25F + CTXF25F",
+    "capacity": 0,
+    "wifi": true,
+    "image": 0,
+    "price": 235859
+  },
+  {
+    "brand": "Daikin",
+    "series": "Sky Air",
+    "type": "Conductos",
+    "model": "ADEAS35A",
+    "capacity": 3000,
+    "wifi": false,
+    "image": 1,
+    "price": 138454
+  },
+  {
+    "brand": "Daikin",
+    "series": "Sky Air",
+    "type": "Conductos",
+    "model": "ADEAS50A",
+    "capacity": 4300,
+    "wifi": false,
+    "image": 1,
+    "price": 194671
+  },
+  {
+    "brand": "Daikin",
+    "series": "Sky Air",
+    "type": "Conductos",
+    "model": "ADEAS60A",
+    "capacity": 5100,
+    "wifi": false,
+    "image": 1,
+    "price": 200237
+  },
+  {
+    "brand": "Daikin",
+    "series": "Sky Air",
+    "type": "Conductos",
+    "model": "ADEAS71A",
+    "capacity": 6100,
+    "wifi": false,
+    "image": 1,
+    "price": 201628
+  },
+  {
+    "brand": "Daikin",
+    "series": "Sky Air",
+    "type": "Conductos",
+    "model": "ADEAS100A",
+    "capacity": 8170,
+    "wifi": false,
+    "image": 1,
+    "price": 292076
+  },
+  {
+    "brand": "Daikin",
+    "series": "Sky Air",
+    "type": "Conductos",
+    "model": "ADEAS125A",
+    "capacity": 10400,
+    "wifi": false,
+    "image": 1,
+    "price": 343561
+  },
+  {
+    "brand": "Mitsubishi Electric",
+    "series": "MSZ-HR",
+    "type": "Split de pared",
+    "model": "MSZ-HR25VFK",
+    "capacity": 2150,
+    "wifi": true,
+    "image": 2,
+    "price": 69297
+  },
+  {
+    "brand": "Mitsubishi Electric",
+    "series": "MSZ-HR",
+    "type": "Split de pared",
+    "model": "MSZ-HR35VFK",
+    "capacity": 3000,
+    "wifi": true,
+    "image": 2,
+    "price": 73610
+  },
+  {
+    "brand": "Mitsubishi Electric",
+    "series": "MSZ-HR",
+    "type": "Split de pared",
+    "model": "MSZ-HR42VFK",
+    "capacity": 3600,
+    "wifi": true,
+    "image": 2,
+    "price": 102832
+  },
+  {
+    "brand": "Mitsubishi Electric",
+    "series": "MSZ-HR",
+    "type": "Split de pared",
+    "model": "MSZ-HR50VFK",
+    "capacity": 4300,
+    "wifi": true,
+    "image": 2,
+    "price": 130662
+  },
+  {
+    "brand": "Mitsubishi Electric",
+    "series": "MSZ-HR",
+    "type": "Split de pared",
+    "model": "MSZ-HR60VFK",
+    "capacity": 5100,
+    "wifi": true,
+    "image": 2,
+    "price": 164058
+  },
+  {
+    "brand": "Mitsubishi Electric",
+    "series": "MSZ-HR",
+    "type": "Split de pared",
+    "model": "MSZ-HR71VFK",
+    "capacity": 6000,
+    "wifi": true,
+    "image": 2,
+    "price": 188548
+  },
+  {
+    "brand": "Mitsubishi Electric",
+    "series": "MSZ-HR",
+    "type": "Multisplit",
+    "model": "MXZ-2HA40VF + MSZ-HR25VFK + MSZ-HR25VFK",
+    "capacity": 0,
+    "wifi": true,
+    "image": 2,
+    "price": 169624
+  },
+  {
+    "brand": "Mitsubishi Electric",
+    "series": "MSZ-HR",
+    "type": "Multisplit",
+    "model": "MXZ-2HA40VF + MSZ-HR35VFK + MSZ-HR25VFK",
+    "capacity": 0,
+    "wifi": true,
+    "image": 2,
+    "price": 171015
+  },
+  {
+    "brand": "Mitsubishi Electric",
+    "series": "MSZ-HR",
+    "type": "Multisplit",
+    "model": "MXZ-2HA50VF + MSZ-HR35VFK + MSZ-HR35VFK",
+    "capacity": 0,
+    "wifi": true,
+    "image": 2,
+    "price": 189105
+  },
+  {
+    "brand": "Mitsubishi Electric",
+    "series": "Serie Pro",
+    "type": "Conductos",
+    "model": "MGPEZ-35VJA",
+    "capacity": 3000,
+    "wifi": false,
+    "image": 3,
+    "price": 135671
+  },
+  {
+    "brand": "Mitsubishi Electric",
+    "series": "Serie Pro",
+    "type": "Conductos",
+    "model": "MGPEZ-50VJA",
+    "capacity": 4300,
+    "wifi": false,
+    "image": 3,
+    "price": 184652
+  },
+  {
+    "brand": "Mitsubishi Electric",
+    "series": "Serie Pro",
+    "type": "Conductos",
+    "model": "MGPEZ-60VJA",
+    "capacity": 5100,
+    "wifi": false,
+    "image": 3,
+    "price": 191749
+  },
+  {
+    "brand": "Mitsubishi Electric",
+    "series": "Serie Pro",
+    "type": "Conductos",
+    "model": "MGPEZ-71VJA",
+    "capacity": 6100,
+    "wifi": false,
+    "image": 3,
+    "price": 193279
+  },
+  {
+    "brand": "Mitsubishi Electric",
+    "series": "Serie Pro",
+    "type": "Conductos",
+    "model": "MGPEZ-100VJA",
+    "capacity": 8100,
+    "wifi": false,
+    "image": 3,
+    "price": 291658
+  },
+  {
+    "brand": "Mitsubishi Electric",
+    "series": "Serie Pro",
+    "type": "Conductos",
+    "model": "MGPEZ-125VJA",
+    "capacity": 10400,
+    "wifi": false,
+    "image": 3,
+    "price": 344396
+  },
+  {
+    "brand": "Mitsubishi Electric",
+    "series": "Serie Pro",
+    "type": "Conductos",
+    "model": "MGPEZ-140VJA",
+    "capacity": 11500,
+    "wifi": false,
+    "image": 3,
+    "price": 436235
+  },
+  {
+    "brand": "Mitsubishi Heavy",
+    "series": "Smart+",
+    "type": "Split de pared",
+    "model": "SRK25ZTL-W",
+    "capacity": 2150,
+    "wifi": true,
+    "image": 4,
+    "price": 62618
+  },
+  {
+    "brand": "Mitsubishi Heavy",
+    "series": "Smart+",
+    "type": "Split de pared",
+    "model": "SRK35ZTL-W",
+    "capacity": 3000,
+    "wifi": true,
+    "image": 4,
+    "price": 64705
+  },
+  {
+    "brand": "Mitsubishi Heavy",
+    "series": "Smart+",
+    "type": "Split de pared",
+    "model": "SRK50ZTL-W",
+    "capacity": 4300,
+    "wifi": true,
+    "image": 4,
+    "price": 118973
+  },
+  {
+    "brand": "Mitsubishi Heavy",
+    "series": "Smart+",
+    "type": "Split de pared",
+    "model": "SRK63ZTL-W",
+    "capacity": 4600,
+    "wifi": true,
+    "image": 4,
+    "price": 149586
+  },
+  {
+    "brand": "Mitsubishi Heavy",
+    "series": "Smart+",
+    "type": "Split de pared",
+    "model": "SRK71ZTL-W",
+    "capacity": 5200,
+    "wifi": true,
+    "image": 4,
+    "price": 171850
+  },
+  {
+    "brand": "Mitsubishi Heavy",
+    "series": "Smart+",
+    "type": "Split de pared",
+    "model": "SRK80ZR-WF",
+    "capacity": 6900,
+    "wifi": true,
+    "image": 4,
+    "price": 218466
+  },
+  {
+    "brand": "Mitsubishi Heavy",
+    "series": "Smart+",
+    "type": "Multisplit",
+    "model": "SCM40ZS-W + SRK25ZS-WF + SRK25ZS-WF",
+    "capacity": 0,
+    "wifi": true,
+    "image": 4,
+    "price": 156961
+  },
+  {
+    "brand": "Mitsubishi Heavy",
+    "series": "Smart+",
+    "type": "Multisplit",
+    "model": "SCM40ZS-W + SRK35ZS-WF + SRK25ZS-WF",
+    "capacity": 0,
+    "wifi": true,
+    "image": 4,
+    "price": 159327
+  },
+  {
+    "brand": "Mitsubishi Heavy",
+    "series": "Smart+",
+    "type": "Multisplit",
+    "model": "SCM50ZS-W + SRK35ZS-WF + SRK35ZS-WF",
+    "capacity": 0,
+    "wifi": true,
+    "image": 4,
+    "price": 194671
+  },
+  {
+    "brand": "Mitsubishi Heavy",
+    "series": "Smart",
+    "type": "Conductos",
+    "model": "FDUM50VHNX-W",
+    "capacity": 4000,
+    "wifi": false,
+    "image": 5,
+    "price": 212900
+  },
+  {
+    "brand": "Mitsubishi Heavy",
+    "series": "Smart",
+    "type": "Conductos",
+    "model": "FDUM60VHNX-W",
+    "capacity": 4800,
+    "wifi": false,
+    "image": 5,
+    "price": 229598
+  },
+  {
+    "brand": "Mitsubishi Heavy",
+    "series": "Smart",
+    "type": "Conductos",
+    "model": "FDUM71VHNX-W",
+    "capacity": 6100,
+    "wifi": false,
+    "image": 5,
+    "price": 175051
+  },
+  {
+    "brand": "Mitsubishi Heavy",
+    "series": "Smart",
+    "type": "Conductos",
+    "model": "FDUM90VHNX-W",
+    "capacity": 7740,
+    "wifi": false,
+    "image": 5,
+    "price": 220553
+  },
+  {
+    "brand": "Mitsubishi Heavy",
+    "series": "Smart",
+    "type": "Conductos",
+    "model": "FDUM100VHNP-W",
+    "capacity": 8600,
+    "wifi": false,
+    "image": 5,
+    "price": 258680
+  },
+  {
+    "brand": "Mitsubishi Heavy",
+    "series": "Smart",
+    "type": "Conductos",
+    "model": "FDUM125VHNP-W",
+    "capacity": 10700,
+    "wifi": false,
+    "image": 5,
+    "price": 300981
+  },
+  {
+    "brand": "Haier",
+    "series": "Geos",
+    "type": "Split de pared",
+    "model": "GEOS25+",
+    "capacity": 2150,
+    "wifi": true,
+    "image": 6,
+    "price": 46615
+  },
+  {
+    "brand": "Haier",
+    "series": "Geos",
+    "type": "Split de pared",
+    "model": "GEOS35+",
+    "capacity": 3000,
+    "wifi": true,
+    "image": 6,
+    "price": 48703
+  },
+  {
+    "brand": "Haier",
+    "series": "Geos",
+    "type": "Split de pared",
+    "model": "GEOS50+",
+    "capacity": 4300,
+    "wifi": true,
+    "image": 6,
+    "price": 84186
+  },
+  {
+    "brand": "Haier",
+    "series": "Geos",
+    "type": "Split de pared",
+    "model": "GEOS68+",
+    "capacity": 5300,
+    "wifi": true,
+    "image": 6,
+    "price": 111042
+  },
+  {
+    "brand": "Haier",
+    "series": "Geos",
+    "type": "Multisplit",
+    "model": "2U40S2SM3FRA + GEOS25 + GEOS25",
+    "capacity": 0,
+    "wifi": true,
+    "image": 6,
+    "price": 104363
+  },
+  {
+    "brand": "Haier",
+    "series": "Geos",
+    "type": "Multisplit",
+    "model": "2U40S2SM3FRA + GEOS35 + GEOS25",
+    "capacity": 0,
+    "wifi": true,
+    "image": 6,
+    "price": 105615
+  },
+  {
+    "brand": "Haier",
+    "series": "Geos",
+    "type": "Multisplit",
+    "model": "2U50S2SM3FRA + GEOS35 + GEOS35",
+    "capacity": 0,
+    "wifi": true,
+    "image": 6,
+    "price": 120921
+  },
+  {
+    "brand": "Haier",
+    "series": "Media presión",
+    "type": "Conductos",
+    "model": "Media presión 35",
+    "capacity": 3000,
+    "wifi": false,
+    "image": 7,
+    "price": 107841
+  },
+  {
+    "brand": "Haier",
+    "series": "Media presión",
+    "type": "Conductos",
+    "model": "Media presión 50",
+    "capacity": 4300,
+    "wifi": false,
+    "image": 7,
+    "price": 131497
+  },
+  {
+    "brand": "Haier",
+    "series": "Media presión",
+    "type": "Conductos",
+    "model": "Media presión 71",
+    "capacity": 6000,
+    "wifi": false,
+    "image": 7,
+    "price": 141237
+  },
+  {
+    "brand": "Haier",
+    "series": "Media presión",
+    "type": "Conductos",
+    "model": "Media presión 105",
+    "capacity": 8000,
+    "wifi": false,
+    "image": 7,
+    "price": 189940
+  },
+  {
+    "brand": "Haier",
+    "series": "Media presión",
+    "type": "Conductos",
+    "model": "Media presión 125",
+    "capacity": 10600,
+    "wifi": false,
+    "image": 7,
+    "price": 221944
+  },
+  {
+    "brand": "Haier",
+    "series": "Media presión",
+    "type": "Conductos",
+    "model": "Media presión 140",
+    "capacity": 11500,
+    "wifi": false,
+    "image": 7,
+    "price": 245600
+  },
+  {
+    "brand": "Giatsu",
+    "series": "Sakura",
+    "type": "Split de pared",
+    "model": "SAKURA09",
+    "capacity": 2150,
+    "wifi": true,
+    "image": 8,
+    "price": 37431
+  },
+  {
+    "brand": "Giatsu",
+    "series": "Sakura",
+    "type": "Split de pared",
+    "model": "SAKURA12",
+    "capacity": 3000,
+    "wifi": true,
+    "image": 8,
+    "price": 38823
+  },
+  {
+    "brand": "Giatsu",
+    "series": "Sakura",
+    "type": "Split de pared",
+    "model": "SAKURA18",
+    "capacity": 4400,
+    "wifi": true,
+    "image": 8,
+    "price": 77228
+  },
+  {
+    "brand": "Giatsu",
+    "series": "Sakura",
+    "type": "Split de pared",
+    "model": "SAKURA24",
+    "capacity": 6100,
+    "wifi": true,
+    "image": 8,
+    "price": 97127
+  },
+  {
+    "brand": "Giatsu",
+    "series": "Aroma",
+    "type": "Multisplit",
+    "model": "IX41B2 + AROMA09 + AROMA09",
+    "capacity": 0,
+    "wifi": true,
+    "image": 9,
+    "price": 95318
+  },
+  {
+    "brand": "Giatsu",
+    "series": "Aroma",
+    "type": "Multisplit",
+    "model": "IX41B2 + AROMA12 + AROMA12",
+    "capacity": 0,
+    "wifi": true,
+    "image": 9,
+    "price": 96709,
+    "high": 110624
+  },
+  {
+    "brand": "Giatsu",
+    "series": "Inspira",
+    "type": "Conductos",
+    "model": "Inspira 3000",
+    "capacity": 3000,
+    "wifi": true,
+    "image": 10,
+    "price": 85577
+  },
+  {
+    "brand": "Giatsu",
+    "series": "Inspira",
+    "type": "Conductos",
+    "model": "Inspira 4300",
+    "capacity": 4300,
+    "wifi": true,
+    "image": 10,
+    "price": 97127
+  },
+  {
+    "brand": "Giatsu",
+    "series": "Inspira",
+    "type": "Conductos",
+    "model": "Inspira 6100",
+    "capacity": 6100,
+    "wifi": true,
+    "image": 10,
+    "price": 113407
+  },
+  {
+    "brand": "Giatsu",
+    "series": "Inspira",
+    "type": "Conductos",
+    "model": "Inspira 7000",
+    "capacity": 7000,
+    "wifi": true,
+    "image": 10,
+    "price": 141237
+  },
+  {
+    "brand": "Giatsu",
+    "series": "Inspira",
+    "type": "Conductos",
+    "model": "Inspira 9000",
+    "capacity": 9000,
+    "wifi": true,
+    "image": 10,
+    "price": 163501
+  },
+  {
+    "brand": "Giatsu",
+    "series": "Admira Plus",
+    "type": "Conductos",
+    "model": "Admira Plus 10400",
+    "capacity": 10400,
+    "wifi": true,
+    "image": 11,
+    "price": 225284
+  },
+  {
+    "brand": "Giatsu",
+    "series": "Admira Plus",
+    "type": "Conductos",
+    "model": "Admira Plus 12000",
+    "capacity": 12000,
+    "wifi": true,
+    "image": 11,
+    "price": 260906
+  },
+  {
+    "brand": "Eficlim",
+    "series": "EFI",
+    "type": "Split de pared",
+    "model": "EFI-25V-DK-WR",
+    "capacity": 2150,
+    "wifi": false,
+    "image": 12,
+    "price": 34648
+  },
+  {
+    "brand": "Eficlim",
+    "series": "EFI",
+    "type": "Split de pared",
+    "model": "EFI-35V-DK-WR",
+    "capacity": 3000,
+    "wifi": false,
+    "image": 12,
+    "price": 36040
+  },
+  {
+    "brand": "Eficlim",
+    "series": "EFI",
+    "type": "Split de pared",
+    "model": "EFI-50V-DK-WR",
+    "capacity": 4300,
+    "wifi": false,
+    "image": 12,
+    "price": 73610
+  },
+  {
+    "brand": "Eficlim",
+    "series": "EFI",
+    "type": "Split de pared",
+    "model": "EFI-71V-TF-WR",
+    "capacity": 6100,
+    "wifi": false,
+    "image": 12,
+    "price": 101440
+  },
+  {
+    "brand": "Eficlim",
+    "series": "EFI",
+    "type": "Multisplit",
+    "model": "EFI-2x1 40W2 + EFI25EV + EFI25EV",
+    "capacity": 0,
+    "wifi": false,
+    "image": 12,
+    "price": 81681
+  },
+  {
+    "brand": "Eficlim",
+    "series": "EFI",
+    "type": "Multisplit",
+    "model": "EFI-3x1 60W2 + EFI35EV + EFI25EV + EFI25EV",
+    "capacity": 0,
+    "wifi": false,
+    "image": 12,
+    "price": 131914
+  },
+  {
+    "brand": "Sinclair",
+    "series": "Sky",
+    "type": "Split de pared",
+    "model": "SKY-09BS3",
+    "capacity": 2150,
+    "wifi": true,
+    "image": 13,
+    "price": 31726
+  },
+  {
+    "brand": "Sinclair",
+    "series": "Sky",
+    "type": "Split de pared",
+    "model": "SKY-12BS3",
+    "capacity": 3000,
+    "wifi": true,
+    "image": 13,
+    "price": 33257
+  },
+  {
+    "brand": "Sinclair",
+    "series": "Sky",
+    "type": "Split de pared",
+    "model": "SKY-18BS3",
+    "capacity": 4300,
+    "wifi": true,
+    "image": 13,
+    "price": 59695
+  },
+  {
+    "brand": "Sinclair",
+    "series": "Sky",
+    "type": "Split de pared",
+    "model": "SKY-24BS3",
+    "capacity": 6100,
+    "wifi": true,
+    "image": 13,
+    "price": 76393
+  }
+]

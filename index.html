@@ -83,7 +83,7 @@
 <meta name="theme-color" content="#101f25">
 <link rel="preload" href="/portada/assets/bricolage.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/3d.css?v=2">
-<link rel="stylesheet" href="/portada/styles.css?v=2">
+<link rel="stylesheet" href="/portada/styles.css?v=3">
 <script src="/portada/menu.js" defer></script>
 </head>
 <body>
@@ -113,6 +113,7 @@
       <nav class="main-nav" id="navegacion" aria-label="Navegación principal">
         <a href="#split-conductos">Servicios</a>
         <a href="#solo-instalacion">Precios</a>
+        <a href="/tienda/">Tienda</a>
         <a href="#trabajos">Trabajos</a>
         <a href="#contacto">Contacto</a>
       </nav>
@@ -244,53 +245,30 @@
 <section class="section" id="equipos">
   <div class="wrap">
     <div class="section-heading">
-      <h2>Equipos disponibles</h2>
-      <p>Trabajamos con estas marcas — elige la que mejor se adapte a tu presupuesto.</p>
+      <h2>Tienda de equipos</h2>
+      <p>Compara splits, multisplits y equipos por conductos. Precios con IVA incluido.</p>
     </div>
     <div class="product-grid">
-      <div class="product-card">
-        <svg class="product-icon" viewBox="0 0 100 100" fill="none" stroke="var(--cool)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-          <rect x="15" y="30" width="70" height="26" rx="6"/>
-          <line x1="24" y1="40" x2="76" y2="40"/>
-          <line x1="24" y1="48" x2="76" y2="48"/>
-          <path d="M30 56 L26 68" stroke-width="2.5"/>
-          <path d="M50 56 L50 70" stroke-width="2.5"/>
-          <path d="M70 56 L74 68" stroke-width="2.5"/>
-        </svg>
-        <div class="product-brand">Haier</div>
-        <div class="product-tagline">Opción económica</div>
-        <a class="button button-primary" href="https://wa.me/34643153338?text=Hola%2C%20me%20interesa%20el%20equipo%20Haier%2C%20%C2%BFme%20dais%20m%C3%A1s%20info%3F" target="_blank" rel="noopener">Consultar este equipo</a>
-      </div>
-      <div class="product-card">
-        <svg class="product-icon" viewBox="0 0 100 100" fill="none" stroke="var(--accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-          <rect x="15" y="30" width="70" height="26" rx="6"/>
-          <line x1="24" y1="40" x2="76" y2="40"/>
-          <line x1="24" y1="48" x2="76" y2="48"/>
-          <path d="M30 56 L26 68" stroke-width="2.5"/>
-          <path d="M50 56 L50 70" stroke-width="2.5"/>
-          <path d="M70 56 L74 68" stroke-width="2.5"/>
-        </svg>
-        <div class="product-brand">Daikin</div>
-        <div class="product-tagline">Eficiencia y silencio</div>
-        <a class="button button-primary" href="https://wa.me/34643153338?text=Hola%2C%20me%20interesa%20el%20equipo%20Daikin%2C%20%C2%BFme%20dais%20m%C3%A1s%20info%3F" target="_blank" rel="noopener">Consultar este equipo</a>
-      </div>
-      <div class="product-card">
-        <svg class="product-icon" viewBox="0 0 100 100" fill="none" stroke="var(--ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-          <rect x="15" y="30" width="70" height="26" rx="6"/>
-          <line x1="24" y1="40" x2="76" y2="40"/>
-          <line x1="24" y1="48" x2="76" y2="48"/>
-          <path d="M30 56 L26 68" stroke-width="2.5"/>
-          <path d="M50 56 L50 70" stroke-width="2.5"/>
-          <path d="M70 56 L74 68" stroke-width="2.5"/>
-        </svg>
-        <div class="product-brand">Mitsubishi</div>
-        <div class="product-tagline">Gama alta, máxima durabilidad</div>
-        <a class="button button-primary" href="https://wa.me/34643153338?text=Hola%2C%20me%20interesa%20el%20equipo%20Mitsubishi%2C%20%C2%BFme%20dais%20m%C3%A1s%20info%3F" target="_blank" rel="noopener">Consultar este equipo</a>
-      </div>
+      <a class="product-card" href="/tienda/?tipo=split" style="text-decoration:none">
+        <img src="/tienda/2.webp" width="260" height="155" class="product-icon" style="width:100%;object-fit:contain;mix-blend-mode:multiply" loading="lazy" alt="Mitsubishi Electric MSZ-HR">
+        <div class="product-brand">Split de pared</div>
+        <div class="product-tagline">Para una estancia</div>
+        <span class="button button-primary">Ver modelos</span>
+      </a>
+      <a class="product-card" href="/tienda/?tipo=multi" style="text-decoration:none">
+        <img src="/tienda/6.webp" width="260" height="155" class="product-icon" style="width:100%;object-fit:contain;mix-blend-mode:multiply" loading="lazy" alt="Unidad interior y exterior Haier Geos">
+        <div class="product-brand">Multisplit</div>
+        <div class="product-tagline">Para dos o tres estancias</div>
+        <span class="button button-primary">Ver modelos</span>
+      </a>
+      <a class="product-card" href="/tienda/?tipo=conductos" style="text-decoration:none">
+        <img src="/tienda/1.webp" width="260" height="155" class="product-icon" style="width:100%;object-fit:contain;mix-blend-mode:multiply" loading="lazy" alt="Daikin Sky Air">
+        <div class="product-brand">Conductos</div>
+        <div class="product-tagline">Para climatización centralizada</div>
+        <span class="button button-primary">Ver modelos</span>
+      </a>
     </div>
-    <p class="section-note">
-      Te recomendamos el modelo y la potencia según tu espacio. Ilustraciones genéricas, no fotos reales del equipo.
-    </p>
+    <p class="section-note"><a href="/tienda/">Ver toda la tienda</a> · Instalación y transporte a consultar.</p>
   </div>
 </section>
 

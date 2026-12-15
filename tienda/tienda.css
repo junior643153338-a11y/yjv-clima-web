@@ -1,0 +1,58 @@
+.bar, .buy {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .6rem;
+  flex-wrap: wrap;
+}
+header .bar { min-height: 74px; }
+header .brand { font-size: 1rem; }
+main.wrap { padding-block: clamp(2rem,5vw,4rem); }
+main h1 { font-size: clamp(2.2rem,6vw,4.7rem); margin-bottom: .6rem; }
+p { color: var(--muted); }
+.filters, #products {
+  display: grid;
+  gap: 1rem;
+  margin: 1.5rem 0;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px),1fr));
+}
+.filters { grid-template-columns: repeat(4, minmax(0,1fr)); }
+select, input, article, dialog {
+  min-width: 0;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: .8rem;
+  color: var(--ink);
+  background: white;
+  font: inherit;
+}
+button { cursor: pointer; font: inherit; }
+button:not(.button) {
+  background: transparent;
+  border: 0;
+  color: var(--rust);
+  font-weight: 700;
+  padding: .6rem 0;
+  text-decoration: underline;
+}
+article { display: flex; flex-direction: column; padding: 1.25rem; gap: .5rem; }
+article img { width: 100%; object-fit: contain; height: 175px; padding: 1rem; }
+article h2, dialog h2 { font: 750 1.55rem/1.15 var(--title); letter-spacing: -.03em; }
+article small { color: var(--cool); font-weight: 700; font-size: .9rem; }
+.model { overflow-wrap: anywhere; font-weight: 600; }
+.buy { margin-top: auto; padding-top: 1rem; border-top: 1px solid var(--line); }
+.buy strong, #total { font: 750 1.35rem var(--title); }
+.note { font-size: .9rem; margin-block: .5rem 1rem; }
+dialog { width: min(94vw, 530px); padding: 1.5rem; margin: auto; max-height: 90dvh; }
+dialog::backdrop { background: #101f2599; }
+#lines > div { border-bottom: 1px solid var(--line); padding-block: .8rem; margin-bottom: 1rem; }
+#lines .bar button { min-width: 44px; background: var(--paper); text-decoration: none; border-radius: 8px; }
+#order[hidden] { display: none; }
+@media (max-width: 850px) {
+  .filters { grid-template-columns: repeat(2,minmax(0,1fr)); gap: .5rem; }
+}
+@media (max-width: 480px) {
+  header .brand { font-size: .86rem; gap: .4rem; }
+  header .button { padding: .65rem; font-size: .85rem; }
+  select, input { padding: .6rem .3rem; font-size: 1rem; }
+}

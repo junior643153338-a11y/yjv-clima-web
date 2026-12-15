@@ -573,7 +573,7 @@ details p a { text-underline-offset: .15em; }
   padding: clamp(1rem, 2.1vw, 1.6rem);
 }
 .product-card { display: grid; justify-items: start; grid-template-rows: auto auto 1fr auto; }
-.product-icon { width: 68px; height: 68px; margin-bottom: .5rem; }
+.product-icon { width: 68px; height: 155px; margin-bottom: .5rem; }
 .product-brand {
   font-family: var(--title);
   font-size: 1.5rem;
