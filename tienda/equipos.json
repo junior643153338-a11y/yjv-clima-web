@@ -7,7 +7,14 @@
     "capacity": 2150,
     "wifi": true,
     "image": 0,
-    "price": 66792
+    "price": 66792,
+    "energy": {
+      "cooling": 135,
+      "heating": 801,
+      "coolWatts": 772,
+      "heatWatts": 750,
+      "seer": 6.5
+    }
   },
   {
     "brand": "Daikin",
@@ -17,7 +24,14 @@
     "capacity": 3000,
     "wifi": true,
     "image": 0,
-    "price": 72358
+    "price": 72358,
+    "energy": {
+      "cooling": 188,
+      "heating": 867,
+      "coolWatts": 1000,
+      "heatWatts": 940,
+      "seer": 6.5
+    }
   },
   {
     "brand": "Daikin",
@@ -27,7 +41,14 @@
     "capacity": 3600,
     "wifi": true,
     "image": 0,
-    "price": 105058
+    "price": 105058,
+    "energy": {
+      "cooling": 226,
+      "heating": 1075,
+      "coolWatts": 1270,
+      "heatWatts": 1240,
+      "seer": 6.5
+    }
   },
   {
     "brand": "Daikin",
@@ -37,7 +58,14 @@
     "capacity": 4300,
     "wifi": true,
     "image": 0,
-    "price": 136367
+    "price": 136367,
+    "energy": {
+      "cooling": 282,
+      "heating": 1585,
+      "coolWatts": 1500,
+      "heatWatts": 1620,
+      "seer": 6.21
+    }
   },
   {
     "brand": "Daikin",
@@ -47,7 +75,14 @@
     "capacity": 5100,
     "wifi": true,
     "image": 0,
-    "price": 176721
+    "price": 176721,
+    "energy": {
+      "cooling": 342,
+      "heating": 1654,
+      "coolWatts": 1850,
+      "heatWatts": 1630,
+      "seer": 6.15
+    }
   },
   {
     "brand": "Daikin",
@@ -57,7 +92,14 @@
     "capacity": 6000,
     "wifi": true,
     "image": 0,
-    "price": 198706
+    "price": 198706,
+    "energy": {
+      "cooling": 483,
+      "heating": 2275,
+      "coolWatts": 2770,
+      "heatWatts": 2210,
+      "seer": 5.15
+    }
   },
   {
     "brand": "Daikin",
@@ -67,7 +109,13 @@
     "capacity": 0,
     "wifi": true,
     "image": 0,
-    "price": 173938
+    "price": 173938,
+    "energy": {
+      "coolWatts": 970,
+      "heatWatts": 981,
+      "seer": 7.35
+    },
+    "variant": "Unidad exterior 2MXF40A"
   },
   {
     "brand": "Daikin",
@@ -77,7 +125,13 @@
     "capacity": 0,
     "wifi": true,
     "image": 0,
-    "price": 176025
+    "price": 176025,
+    "energy": {
+      "coolWatts": 970,
+      "heatWatts": 981,
+      "seer": 7.35
+    },
+    "variant": "Unidad exterior 2MXF40A"
   },
   {
     "brand": "Daikin",
@@ -87,7 +141,13 @@
     "capacity": 0,
     "wifi": true,
     "image": 0,
-    "price": 187157
+    "price": 187157,
+    "energy": {
+      "coolWatts": 1246,
+      "heatWatts": 1372,
+      "seer": 7.88
+    },
+    "variant": "Unidad exterior 2MXF50A"
   },
   {
     "brand": "Daikin",
@@ -107,7 +167,12 @@
     "capacity": 3000,
     "wifi": false,
     "image": 1,
-    "price": 138454
+    "price": 138454,
+    "energy": {
+      "cooling": 196,
+      "heating": 995,
+      "seer": 5.75
+    }
   },
   {
     "brand": "Daikin",
@@ -117,7 +182,12 @@
     "capacity": 4300,
     "wifi": false,
     "image": 1,
-    "price": 194671
+    "price": 194671,
+    "energy": {
+      "cooling": 280,
+      "heating": 1520,
+      "seer": 5.65
+    }
   },
   {
     "brand": "Daikin",
@@ -127,7 +197,12 @@
     "capacity": 5100,
     "wifi": false,
     "image": 1,
-    "price": 200237
+    "price": 200237,
+    "energy": {
+      "cooling": 339,
+      "heating": 1610,
+      "seer": 5.74
+    }
   },
   {
     "brand": "Daikin",
@@ -137,7 +212,12 @@
     "capacity": 6100,
     "wifi": false,
     "image": 1,
-    "price": 201628
+    "price": 201628,
+    "energy": {
+      "cooling": 430,
+      "heating": 1657,
+      "seer": 5.35
+    }
   },
   {
     "brand": "Daikin",
@@ -147,7 +227,12 @@
     "capacity": 8170,
     "wifi": false,
     "image": 1,
-    "price": 292076
+    "price": 292076,
+    "energy": {
+      "cooling": 633,
+      "heating": 2205,
+      "seer": 5.13
+    }
   },
   {
     "brand": "Daikin",
@@ -157,7 +242,12 @@
     "capacity": 10400,
     "wifi": false,
     "image": 1,
-    "price": 343561
+    "price": 343561,
+    "energy": {
+      "cooling": 1497,
+      "heating": 2366,
+      "seer": 4.73
+    }
   },
   {
     "brand": "Mitsubishi Electric",
@@ -167,7 +257,15 @@
     "capacity": 2150,
     "wifi": true,
     "image": 2,
-    "price": 69297
+    "price": 69297,
+    "energy": {
+      "cooling": 141,
+      "heating": 614,
+      "coolWatts": 800,
+      "heatWatts": 850,
+      "seer": 6.2,
+      "outdoorDb": 50
+    }
   },
   {
     "brand": "Mitsubishi Electric",
@@ -177,7 +275,15 @@
     "capacity": 3000,
     "wifi": true,
     "image": 2,
-    "price": 73610
+    "price": 73610,
+    "energy": {
+      "cooling": 191,
+      "heating": 781,
+      "coolWatts": 1210,
+      "heatWatts": 975,
+      "seer": 6.2,
+      "outdoorDb": 51
+    }
   },
   {
     "brand": "Mitsubishi Electric",
@@ -187,7 +293,15 @@
     "capacity": 3600,
     "wifi": true,
     "image": 2,
-    "price": 102832
+    "price": 102832,
+    "energy": {
+      "cooling": 226,
+      "heating": 928,
+      "coolWatts": 1340,
+      "heatWatts": 1300,
+      "seer": 6.5,
+      "outdoorDb": 50
+    }
   },
   {
     "brand": "Mitsubishi Electric",
@@ -197,7 +311,15 @@
     "capacity": 4300,
     "wifi": true,
     "image": 2,
-    "price": 130662
+    "price": 130662,
+    "energy": {
+      "cooling": 269,
+      "heating": 1224,
+      "coolWatts": 2050,
+      "heatWatts": 1550,
+      "seer": 6.5,
+      "outdoorDb": 50
+    }
   },
   {
     "brand": "Mitsubishi Electric",
@@ -207,7 +329,15 @@
     "capacity": 5100,
     "wifi": true,
     "image": 2,
-    "price": 164058
+    "price": 164058,
+    "energy": {
+      "cooling": 296,
+      "heating": 1430,
+      "coolWatts": 1810,
+      "heatWatts": 1810,
+      "seer": 7.2,
+      "outdoorDb": 53
+    }
   },
   {
     "brand": "Mitsubishi Electric",
@@ -217,7 +347,15 @@
     "capacity": 6000,
     "wifi": true,
     "image": 2,
-    "price": 188548
+    "price": 188548,
+    "energy": {
+      "cooling": 355,
+      "heating": 1755,
+      "coolWatts": 2330,
+      "heatWatts": 2440,
+      "seer": 7,
+      "outdoorDb": 53
+    }
   },
   {
     "brand": "Mitsubishi Electric",
@@ -227,7 +365,15 @@
     "capacity": 0,
     "wifi": true,
     "image": 2,
-    "price": 169624
+    "price": 169624,
+    "energy": {
+      "cooling": 172,
+      "heating": 1043,
+      "coolWatts": 1050,
+      "heatWatts": 910,
+      "seer": 8.12
+    },
+    "variant": "Unidad exterior MXZ-2HA40VF"
   },
   {
     "brand": "Mitsubishi Electric",
@@ -237,7 +383,15 @@
     "capacity": 0,
     "wifi": true,
     "image": 2,
-    "price": 171015
+    "price": 171015,
+    "energy": {
+      "cooling": 172,
+      "heating": 1043,
+      "coolWatts": 1050,
+      "heatWatts": 910,
+      "seer": 8.12
+    },
+    "variant": "Unidad exterior MXZ-2HA40VF"
   },
   {
     "brand": "Mitsubishi Electric",
@@ -247,7 +401,15 @@
     "capacity": 0,
     "wifi": true,
     "image": 2,
-    "price": 189105
+    "price": 189105,
+    "energy": {
+      "cooling": 225,
+      "heating": 1043,
+      "coolWatts": 1520,
+      "heatWatts": 1540,
+      "seer": 7.78
+    },
+    "variant": "Unidad exterior MXZ-2HA50VF"
   },
   {
     "brand": "Mitsubishi Electric",
@@ -257,7 +419,13 @@
     "capacity": 3000,
     "wifi": false,
     "image": 3,
-    "price": 135671
+    "price": 135671,
+    "energy": {
+      "cooling": 209,
+      "heating": 905,
+      "coolWatts": 1110,
+      "heatWatts": 1110
+    }
   },
   {
     "brand": "Mitsubishi Electric",
@@ -267,7 +435,13 @@
     "capacity": 4300,
     "wifi": false,
     "image": 3,
-    "price": 184652
+    "price": 184652,
+    "energy": {
+      "cooling": 291,
+      "heating": 1468,
+      "coolWatts": 1550,
+      "heatWatts": 1620
+    }
   },
   {
     "brand": "Mitsubishi Electric",
@@ -277,7 +451,13 @@
     "capacity": 5100,
     "wifi": false,
     "image": 3,
-    "price": 191749
+    "price": 191749,
+    "energy": {
+      "cooling": 366,
+      "heating": 1560,
+      "coolWatts": 1890,
+      "heatWatts": 1890
+    }
   },
   {
     "brand": "Mitsubishi Electric",
@@ -287,7 +467,13 @@
     "capacity": 6100,
     "wifi": false,
     "image": 3,
-    "price": 193279
+    "price": 193279,
+    "energy": {
+      "cooling": 451,
+      "heating": 2080,
+      "coolWatts": 2080,
+      "heatWatts": 2210
+    }
   },
   {
     "brand": "Mitsubishi Electric",
@@ -297,7 +483,13 @@
     "capacity": 8100,
     "wifi": false,
     "image": 3,
-    "price": 291658
+    "price": 291658,
+    "energy": {
+      "cooling": 626,
+      "heating": 2865,
+      "coolWatts": 2950,
+      "heatWatts": 3020
+    }
   },
   {
     "brand": "Mitsubishi Electric",
@@ -307,7 +499,11 @@
     "capacity": 10400,
     "wifi": false,
     "image": 3,
-    "price": 344396
+    "price": 344396,
+    "energy": {
+      "coolWatts": 4170,
+      "heatWatts": 3850
+    }
   },
   {
     "brand": "Mitsubishi Electric",
@@ -317,7 +513,11 @@
     "capacity": 11500,
     "wifi": false,
     "image": 3,
-    "price": 436235
+    "price": 436235,
+    "energy": {
+      "coolWatts": 4960,
+      "heatWatts": 4280
+    }
   },
   {
     "brand": "Mitsubishi Heavy",
@@ -327,7 +527,12 @@
     "capacity": 2150,
     "wifi": true,
     "image": 4,
-    "price": 62618
+    "price": 62618,
+    "energy": {
+      "cooling": 127,
+      "heating": 804,
+      "seer": 6.9
+    }
   },
   {
     "brand": "Mitsubishi Heavy",
@@ -337,7 +542,12 @@
     "capacity": 3000,
     "wifi": true,
     "image": 4,
-    "price": 64705
+    "price": 64705,
+    "energy": {
+      "cooling": 189,
+      "heating": 835,
+      "seer": 6.5
+    }
   },
   {
     "brand": "Mitsubishi Heavy",
@@ -347,7 +557,12 @@
     "capacity": 4300,
     "wifi": true,
     "image": 4,
-    "price": 118973
+    "price": 118973,
+    "energy": {
+      "cooling": 270,
+      "heating": 1302,
+      "seer": 6.5
+    }
   },
   {
     "brand": "Mitsubishi Heavy",
@@ -357,7 +572,12 @@
     "capacity": 4600,
     "wifi": true,
     "image": 4,
-    "price": 149586
+    "price": 149586,
+    "energy": {
+      "cooling": 295,
+      "heating": 1615,
+      "seer": 7.5
+    }
   },
   {
     "brand": "Mitsubishi Heavy",
@@ -367,7 +587,12 @@
     "capacity": 5200,
     "wifi": true,
     "image": 4,
-    "price": 171850
+    "price": 171850,
+    "energy": {
+      "cooling": 351,
+      "heating": 1972,
+      "seer": 7.1
+    }
   },
   {
     "brand": "Mitsubishi Heavy",
@@ -377,7 +602,12 @@
     "capacity": 6900,
     "wifi": true,
     "image": 4,
-    "price": 218466
+    "price": 218466,
+    "energy": {
+      "cooling": 401,
+      "heating": 2259,
+      "seer": 7
+    }
   },
   {
     "brand": "Mitsubishi Heavy",
@@ -387,7 +617,12 @@
     "capacity": 0,
     "wifi": true,
     "image": 4,
-    "price": 156961
+    "price": 156961,
+    "energy": {
+      "coolWatts": 800,
+      "heatWatts": 830
+    },
+    "variant": "Unidad exterior SCM40ZS-W"
   },
   {
     "brand": "Mitsubishi Heavy",
@@ -397,7 +632,12 @@
     "capacity": 0,
     "wifi": true,
     "image": 4,
-    "price": 159327
+    "price": 159327,
+    "energy": {
+      "coolWatts": 800,
+      "heatWatts": 830
+    },
+    "variant": "Unidad exterior SCM40ZS-W"
   },
   {
     "brand": "Mitsubishi Heavy",
@@ -407,7 +647,12 @@
     "capacity": 0,
     "wifi": true,
     "image": 4,
-    "price": 194671
+    "price": 194671,
+    "energy": {
+      "coolWatts": 1020,
+      "heatWatts": 1160
+    },
+    "variant": "Unidad exterior SCM50ZS-W"
   },
   {
     "brand": "Mitsubishi Heavy",
@@ -417,7 +662,12 @@
     "capacity": 4000,
     "wifi": false,
     "image": 5,
-    "price": 212900
+    "price": 212900,
+    "energy": {
+      "coolWatts": 1510,
+      "heatWatts": 1590,
+      "seer": 5.9
+    }
   },
   {
     "brand": "Mitsubishi Heavy",
@@ -427,7 +677,12 @@
     "capacity": 4800,
     "wifi": false,
     "image": 5,
-    "price": 229598
+    "price": 229598,
+    "energy": {
+      "coolWatts": 1540,
+      "heatWatts": 1750,
+      "seer": 6.5
+    }
   },
   {
     "brand": "Mitsubishi Heavy",
@@ -437,7 +692,12 @@
     "capacity": 6100,
     "wifi": false,
     "image": 5,
-    "price": 175051
+    "price": 175051,
+    "energy": {
+      "coolWatts": 1770,
+      "heatWatts": 1780,
+      "seer": 6.9
+    }
   },
   {
     "brand": "Mitsubishi Heavy",
@@ -457,7 +717,12 @@
     "capacity": 8600,
     "wifi": false,
     "image": 5,
-    "price": 258680
+    "price": 258680,
+    "energy": {
+      "coolWatts": 3080,
+      "heatWatts": 2450,
+      "seer": 6.2
+    }
   },
   {
     "brand": "Mitsubishi Heavy",
@@ -467,7 +732,12 @@
     "capacity": 10700,
     "wifi": false,
     "image": 5,
-    "price": 300981
+    "price": 300981,
+    "energy": {
+      "coolWatts": 3850,
+      "heatWatts": 3280,
+      "seer": 5.5
+    }
   },
   {
     "brand": "Haier",
@@ -477,7 +747,13 @@
     "capacity": 2150,
     "wifi": true,
     "image": 6,
-    "price": 46615
+    "price": 46615,
+    "energy": {
+      "cooling": 149,
+      "heating": 840,
+      "seer": 6.1
+    },
+    "variant": "AS25TAEHRA-THC"
   },
   {
     "brand": "Haier",
@@ -487,7 +763,13 @@
     "capacity": 3000,
     "wifi": true,
     "image": 6,
-    "price": 48703
+    "price": 48703,
+    "energy": {
+      "cooling": 184,
+      "heating": 980,
+      "seer": 6.1
+    },
+    "variant": "AS35TAEHRA-THC"
   },
   {
     "brand": "Haier",
@@ -497,7 +779,13 @@
     "capacity": 4300,
     "wifi": true,
     "image": 6,
-    "price": 84186
+    "price": 84186,
+    "energy": {
+      "cooling": 287,
+      "heating": 1610,
+      "seer": 6.1
+    },
+    "variant": "AS50TDDHRA-THC"
   },
   {
     "brand": "Haier",
@@ -507,7 +795,13 @@
     "capacity": 5300,
     "wifi": true,
     "image": 6,
-    "price": 111042
+    "price": 111042,
+    "energy": {
+      "cooling": 350,
+      "heating": 1963,
+      "seer": 7.1
+    },
+    "variant": "AS68TEDHRA-THC"
   },
   {
     "brand": "Haier",
@@ -547,7 +841,15 @@
     "capacity": 3000,
     "wifi": false,
     "image": 7,
-    "price": 107841
+    "price": 107841,
+    "energy": {
+      "cooling": 215,
+      "heating": 1020,
+      "seer": 6.1,
+      "coolWatts": 1080,
+      "heatWatts": 1080
+    },
+    "variant": "AD35S2SM9FA(H)"
   },
   {
     "brand": "Haier",
@@ -557,7 +859,15 @@
     "capacity": 4300,
     "wifi": false,
     "image": 7,
-    "price": 131497
+    "price": 131497,
+    "energy": {
+      "cooling": 291,
+      "heating": 1782,
+      "seer": 6.1,
+      "coolWatts": 1550,
+      "heatWatts": 1480
+    },
+    "variant": "AD50S2SM9FA(H)"
   },
   {
     "brand": "Haier",
@@ -567,7 +877,15 @@
     "capacity": 6000,
     "wifi": false,
     "image": 7,
-    "price": 141237
+    "price": 141237,
+    "energy": {
+      "cooling": 406,
+      "heating": 1831,
+      "seer": 6.83,
+      "coolWatts": 2080,
+      "heatWatts": 2000
+    },
+    "variant": "AD71S2SM9FA(H)"
   },
   {
     "brand": "Haier",
@@ -577,7 +895,18 @@
     "capacity": 8000,
     "wifi": false,
     "image": 7,
-    "price": 189940
+    "price": 189940,
+    "energy": {
+      "cooling": [
+        544,
+        569
+      ],
+      "heating": [
+        2094,
+        2792
+      ]
+    },
+    "variant": "AD105S2SM9FA(H)"
   },
   {
     "brand": "Haier",
@@ -587,7 +916,18 @@
     "capacity": 10600,
     "wifi": false,
     "image": 7,
-    "price": 221944
+    "price": 221944,
+    "energy": {
+      "cooling": [
+        718,
+        735
+      ],
+      "heating": [
+        3003,
+        3032
+      ]
+    },
+    "variant": "AD125S2SM9FA(H)"
   },
   {
     "brand": "Haier",
@@ -597,7 +937,18 @@
     "capacity": 11500,
     "wifi": false,
     "image": 7,
-    "price": 245600
+    "price": 245600,
+    "energy": {
+      "cooling": [
+        758,
+        835
+      ],
+      "heating": [
+        3003,
+        3798
+      ]
+    },
+    "variant": "AD140S2SM8FA(H)"
   },
   {
     "brand": "Giatsu",
@@ -607,7 +958,14 @@
     "capacity": 2150,
     "wifi": true,
     "image": 8,
-    "price": 37431
+    "price": 37431,
+    "energy": {
+      "cooling": 138,
+      "heating": 701,
+      "coolWatts": 770,
+      "heatWatts": 690,
+      "seer": 6.1
+    }
   },
   {
     "brand": "Giatsu",
@@ -617,7 +975,14 @@
     "capacity": 3000,
     "wifi": true,
     "image": 8,
-    "price": 38823
+    "price": 38823,
+    "energy": {
+      "cooling": 175,
+      "heating": 842,
+      "coolWatts": 1190,
+      "heatWatts": 950,
+      "seer": 6.1
+    }
   },
   {
     "brand": "Giatsu",
@@ -627,7 +992,14 @@
     "capacity": 4400,
     "wifi": true,
     "image": 8,
-    "price": 77228
+    "price": 77228,
+    "energy": {
+      "cooling": 271,
+      "heating": 1304,
+      "coolWatts": 1540,
+      "heatWatts": 1340,
+      "seer": 6.1
+    }
   },
   {
     "brand": "Giatsu",
@@ -637,7 +1009,14 @@
     "capacity": 6100,
     "wifi": true,
     "image": 8,
-    "price": 97127
+    "price": 97127,
+    "energy": {
+      "cooling": 321,
+      "heating": 1677,
+      "coolWatts": 2400,
+      "heatWatts": 2200,
+      "seer": 6.1
+    }
   },
   {
     "brand": "Giatsu",
@@ -647,7 +1026,18 @@
     "capacity": 0,
     "wifi": true,
     "image": 9,
-    "price": 95318
+    "price": 95318,
+    "energy": {
+      "coolWatts": [
+        1269,
+        1641
+      ],
+      "heatWatts": [
+        1144,
+        1482
+      ]
+    },
+    "variant": "IX41B2 de 14 o 18, según la unidad exterior"
   },
   {
     "brand": "Giatsu",
@@ -658,7 +1048,18 @@
     "wifi": true,
     "image": 9,
     "price": 96709,
-    "high": 110624
+    "high": 110624,
+    "energy": {
+      "coolWatts": [
+        1269,
+        1641
+      ],
+      "heatWatts": [
+        1144,
+        1482
+      ]
+    },
+    "variant": "IX41B2 de 14 o 18, según la unidad exterior"
   },
   {
     "brand": "Giatsu",
@@ -668,7 +1069,13 @@
     "capacity": 3000,
     "wifi": true,
     "image": 10,
-    "price": 85577
+    "price": 85577,
+    "energy": {
+      "coolWatts": 1052,
+      "heatWatts": 899,
+      "seer": 6.5
+    },
+    "variant": "GIA-D-12INSPWF"
   },
   {
     "brand": "Giatsu",
@@ -678,7 +1085,13 @@
     "capacity": 4300,
     "wifi": true,
     "image": 10,
-    "price": 97127
+    "price": 97127,
+    "energy": {
+      "coolWatts": 1480,
+      "heatWatts": 1390,
+      "seer": 6.1
+    },
+    "variant": "GIA-D-18INSPWF"
   },
   {
     "brand": "Giatsu",
@@ -688,7 +1101,13 @@
     "capacity": 6100,
     "wifi": true,
     "image": 10,
-    "price": 113407
+    "price": 113407,
+    "energy": {
+      "coolWatts": 2080,
+      "heatWatts": 1850,
+      "seer": 6.1
+    },
+    "variant": "GIA-D-24INSPWF"
   },
   {
     "brand": "Giatsu",
@@ -698,7 +1117,13 @@
     "capacity": 7000,
     "wifi": true,
     "image": 10,
-    "price": 141237
+    "price": 141237,
+    "energy": {
+      "coolWatts": 2740,
+      "heatWatts": 2740,
+      "seer": 6.1
+    },
+    "variant": "GIA-D-28INSPWF"
   },
   {
     "brand": "Giatsu",
@@ -708,7 +1133,12 @@
     "capacity": 9000,
     "wifi": true,
     "image": 10,
-    "price": 163501
+    "price": 163501,
+    "energy": {
+      "coolWatts": 3270,
+      "seer": 6.3
+    },
+    "variant": "GIA-D-36INSPWF"
   },
   {
     "brand": "Giatsu",
@@ -718,7 +1148,13 @@
     "capacity": 10400,
     "wifi": true,
     "image": 11,
-    "price": 225284
+    "price": 225284,
+    "energy": {
+      "coolWatts": 4000,
+      "heatWatts": 3550,
+      "seer": 6.1
+    },
+    "variant": "GIA-D-42ADM2R32-WF"
   },
   {
     "brand": "Giatsu",
@@ -728,7 +1164,13 @@
     "capacity": 12000,
     "wifi": true,
     "image": 11,
-    "price": 260906
+    "price": 260906,
+    "energy": {
+      "coolWatts": 4700,
+      "heatWatts": 4600,
+      "seer": 6.1
+    },
+    "variant": "GIA-D-48ADM2R32-WF"
   },
   {
     "brand": "Eficlim",
@@ -768,7 +1210,11 @@
     "capacity": 6100,
     "wifi": false,
     "image": 12,
-    "price": 101440
+    "price": 101440,
+    "energy": {
+      "cooling": 389
+    },
+    "variant": "EFI-71EV-TF WR + EFI-71CV-TF WR"
   },
   {
     "brand": "Eficlim",
@@ -778,7 +1224,12 @@
     "capacity": 0,
     "wifi": false,
     "image": 12,
-    "price": 81681
+    "price": 81681,
+    "energy": {
+      "cooling": 179,
+      "seer": 8
+    },
+    "variant": "40W2 con dos EFI-25EV-TF WR"
   },
   {
     "brand": "Eficlim",
@@ -798,7 +1249,13 @@
     "capacity": 2150,
     "wifi": true,
     "image": 13,
-    "price": 31726
+    "price": 31726,
+    "energy": {
+      "cooling": 130,
+      "heating": 956,
+      "seer": 7.2
+    },
+    "variant": "SIM/SOM-09BS3"
   },
   {
     "brand": "Sinclair",
@@ -808,7 +1265,13 @@
     "capacity": 3000,
     "wifi": true,
     "image": 13,
-    "price": 33257
+    "price": 33257,
+    "energy": {
+      "cooling": 149,
+      "heating": 956,
+      "seer": 7.5
+    },
+    "variant": "SIM/SOM-12BS3"
   },
   {
     "brand": "Sinclair",
@@ -818,7 +1281,13 @@
     "capacity": 4300,
     "wifi": true,
     "image": 13,
-    "price": 59695
+    "price": 59695,
+    "energy": {
+      "cooling": 265,
+      "heating": 1435,
+      "seer": 7
+    },
+    "variant": "SIM/SOM-18BS3"
   },
   {
     "brand": "Sinclair",
@@ -828,6 +1297,12 @@
     "capacity": 6100,
     "wifi": true,
     "image": 13,
-    "price": 76393
+    "price": 76393,
+    "energy": {
+      "cooling": 377,
+      "heating": 1820,
+      "seer": 6.5
+    },
+    "variant": "SIM/SOM-24BS3"
   }
 ]

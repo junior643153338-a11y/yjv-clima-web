@@ -56,3 +56,29 @@ dialog::backdrop { background: #101f2599; }
   header .button { padding: .65rem; font-size: .85rem; }
   select, input { padding: .6rem .3rem; font-size: 1rem; }
 }
+
+#products { align-items: start; }
+article .description { font-size: .95rem; }
+article details { border: 0; font-size: .93rem; }
+article summary { padding: .8rem 0; color: var(--cool); }
+article summary::after { content: "+"; font-size: 1.3rem; line-height: 1; }
+article details[open] summary::after { content: "−"; }
+article dl { margin: 0; }
+article dl div {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: .75rem;
+  padding-block: .5rem;
+  border-top: 1px solid var(--line);
+}
+article dt { color: var(--muted); }
+article dd { margin: 0; font-weight: 700; text-align: right; overflow-wrap: anywhere; }
+article details p { padding: 0 0 .6rem; }
+article .estimate {
+  padding: .8rem;
+  border-radius: .6rem;
+  margin-block: .6rem;
+  background: #edf5f5;
+  color: var(--ink);
+}
