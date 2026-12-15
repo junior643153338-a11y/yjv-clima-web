@@ -82,3 +82,37 @@ article .estimate {
   background: #edf5f5;
   color: var(--ink);
 }
+
+#solicitar {
+  scroll-margin-top: 6rem;
+  margin-top: 1.25rem;
+  border: 1px solid #b6d2d3;
+  border-radius: 14px;
+  background: #edf5f5;
+  padding-inline: clamp(.85rem, 3vw, 1.5rem);
+}
+#solicitar summary { color: #205164; }
+#solicitar summary::after { content: "+"; font-size: 1.5rem; line-height: 1; }
+#solicitar[open] summary::after { content: "−"; }
+#solicitar p { padding: 0 0 .8rem; margin: 0; overflow-wrap: anywhere; }
+#request {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin: .5rem 0 1rem;
+}
+#request label { display: grid; gap: .4rem; font-weight: 700; min-width: 0; }
+#request label:first-child, #request label:last-of-type { grid-column: 1 / -1; }
+#request input, #request select, #request textarea {
+  width: 100%;
+  padding: .8rem;
+  font: 400 1rem/1.4 "DM Sans", sans-serif;
+  border: 1px solid #b6d2d3;
+  border-radius: 10px;
+  color: var(--ink);
+}
+#request textarea { resize: vertical; }
+#request button { justify-self: start; }
+@media (max-width: 680px) {
+  #request { grid-template-columns: minmax(0, 1fr); }
+}

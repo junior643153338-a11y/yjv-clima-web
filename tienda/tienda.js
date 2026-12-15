@@ -198,3 +198,35 @@ byId('close').onclick = () => dialog.close();
 init().catch(() => {
   byId('count').textContent = 'No se pudo cargar el catálogo. Recarga la página o llama al 643 153 338.';
 });
+
+const requestPanel = byId('solicitar');
+function openRequest() {
+  if (location.hash !== '#solicitar') return;
+  requestPanel.open = true;
+  requestPanel.scrollIntoView();
+}
+window.addEventListener('hashchange', openRequest);
+openRequest();
+
+const machine = byId('machine');
+machine.oninput = () => machine.setCustomValidity('');
+byId('request').onsubmit = event => {
+  event.preventDefault();
+  const model = machine.value.trim();
+  if (!model) {
+    machine.setCustomValidity('Indica un modelo o describe el equipo que buscas.');
+    machine.reportValidity();
+    return;
+  }
+  const town = byId('town').value.trim();
+  const message = [
+    'Hola YJV, quiero consultar el precio y la disponibilidad de este equipo.',
+    'Equipo: ' + model,
+    'Solicitud: ' + byId('service').value,
+    town && 'Localidad: ' + town,
+    byId('comment').value.trim()
+  ].filter(Boolean).join('\r\n');
+  const subject = encodeURIComponent('Solicitud de equipo · ' + model);
+  const destination = byId('destination').href;
+  window.location.href = destination + '?subject=' + subject + '&body=' + encodeURIComponent(message);
+};

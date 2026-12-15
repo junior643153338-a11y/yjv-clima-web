@@ -8,8 +8,8 @@
   <link rel="canonical" href="https://yjvclimayconfort.es/tienda/">
   <link rel="icon" href="/favicon.ico">
   <link rel="stylesheet" href="/portada/styles.css?v=2">
-  <link rel="stylesheet" href="tienda.css?v=2">
-  <script src="tienda.js?v=2" defer></script>
+  <link rel="stylesheet" href="tienda.css?v=3">
+  <script src="tienda.js?v=3" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -24,6 +24,31 @@
   <main class="wrap">
     <h1>Aire acondicionado</h1>
     <p>Precios de equipos con IVA incluido. Transporte e instalación se presupuestan aparte.</p>
+    <details id="solicitar">
+      <summary>¿Buscas un modelo concreto? Solicítalo aquí</summary>
+      <p>Te confirmamos precio y disponibilidad por correo, incluso si el equipo no aparece en el catálogo.</p>
+      <form id="request" method="dialog">
+        <label>Marca y modelo o características
+          <input id="machine" required maxlength="100" placeholder="Ej. Daikin TXF35F o split de 3.000 frigorías">
+        </label>
+        <label>Localidad o código postal (opcional)
+          <input id="town" autocomplete="address-level2" maxlength="65" placeholder="Ej. Madrid">
+        </label>
+        <label>¿Qué necesitas?
+          <select id="service">
+            <option>Solo equipo</option>
+            <option>Equipo e instalación</option>
+            <option>Asesoramiento para elegir</option>
+          </select>
+        </label>
+        <label>Más detalles (opcional)
+          <textarea id="comment" rows="3" maxlength="250" placeholder="Unidades, tamaño de la estancia, preinstalación…"></textarea>
+        </label>
+        <button type="submit" class="button button-primary">Preparar correo</button>
+      </form>
+      <p class="note">Se abrirá tu aplicación de correo. Puedes adjuntar una foto de la etiqueta del equipo antes de pulsar «Enviar».</p>
+      <p class="note">También puedes escribir a <a id="destination" href="mailto:junior643153338+maquinas@gmail.com">junior643153338+maquinas@gmail.com</a>.</p>
+    </details>
     <div class="filters">
       <select id="type" aria-label="Tipo de equipo">
         <option value="">Todos los tipos</option>
