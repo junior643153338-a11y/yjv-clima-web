@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,follow">
+  <meta name="referrer" content="no-referrer">
+  <title>Presupuesto de instalación | YJV Clima y Confort</title>
+  <link rel="icon" href="/portada/assets/yjv.png">
+  <link rel="stylesheet" href="form.css">
+  <script defer src="form.js"></script>
+</head>
+<body>
+<header>
+  <a href="/"><img src="/portada/assets/yjv.png" width="46" height="46" alt="">YJV Clima y Confort</a>
+  <a href="tel:+34643153338">643 153 338</a>
+</header>
+<main>
+  <h1>Presupuesto de instalación</h1>
+  <noscript>Activa JavaScript para usar el formulario o llámanos al 643 153 338.</noscript>
+  <form method="post" novalidate autocomplete="on">
+    <ol aria-label="Pasos">
+      <li aria-current="step">Instalación</li><li>Fotos</li><li>Contacto</li>
+    </ol>
+    <input type="text" hidden tabindex="-1" name="website" autocomplete="off">
+    <section>
+      <h2 tabindex="-1">¿Qué equipo necesitas?</h2>
+      <div class="choices" id="systems">
+        <label><input type="radio" name="type" required value="1x1">1x1 <small>1 estancia</small></label>
+        <label><input type="radio" name="type" value="2x1">2x1 <small>2 estancias</small></label>
+        <label><input type="radio" name="type" value="3x1">3x1 <small>3 estancias</small></label>
+        <label><input type="radio" name="type" value="Conductos">Conductos</label>
+        <label><input type="radio" name="type" value="Otros">Otros</label>
+      </div>
+      <div id="details" hidden>
+        <label>¿Qué quieres incluir?
+          <select required name="service">
+            <option value="">Selecciona una opción</option>
+            <option>Máquina e instalación</option><option>Solo instalación</option>
+          </select>
+        </label>
+        <div id="areas"></div>
+        <div class="pair">
+          <label>¿Hay preinstalación?
+            <select required name="pre"><option value="">Elige</option><option>Sí</option><option>No</option><option>No lo sé</option></select>
+          </label>
+          <label>¿Retiramos un equipo?
+            <select required name="remove"><option value="">Elige</option><option>Sí</option><option>No</option><option>No lo sé</option></select>
+          </label>
+        </div>
+        <label>¿Dónde iría la unidad exterior?
+          <select name="location" required>
+            <option value="">Elige la ubicación</option><option>Terraza o balcón</option>
+            <option>Fachada</option><option>Patio</option><option>Azotea</option><option>Otro lugar</option><option>No lo sé</option>
+          </select>
+        </label>
+        <label>Distancia aproximada hasta la unidad exterior
+          <input name="distance" maxlength="120" required placeholder="Ej. 3 m, 6 m o «No lo sé»">
+        </label>
+        <label><span id="noteTitle">Observaciones (opcional)</span>
+          <textarea name="notes" rows="2" maxlength="800" placeholder="Acceso, marca del equipo o dudas"></textarea>
+        </label>
+      </div>
+    </section>
+    <section hidden>
+      <h2 tabindex="-1">Fotos de la instalación</h2>
+      <p>Añade al menos una foto. Cuantas más zonas veamos, mejor podremos valorar el trabajo. Evita incluir personas o documentos. Haz las fotos desde un lugar seguro.</p>
+      <div id="photos"></div>
+    </section>
+    <section hidden>
+      <h2 tabindex="-1">¿Cómo te contactamos?</h2>
+      <label>Nombre<input name="name" required maxlength="90" autocomplete="name" pattern=".*\S.*"></label>
+      <label>Teléfono<input type="tel" name="phone" required autocomplete="tel" maxlength="24" placeholder="Ej. 612 345 678"></label>
+      <label>Dirección de instalación<input name="address" autocomplete="street-address" maxlength="180" required pattern=".*\S.*" placeholder="Calle, número, piso y localidad"></label>
+      <label>Código postal<input name="zip" autocomplete="postal-code" required inputmode="numeric" pattern="[0-9]{5}" maxlength="5" placeholder="Ej. 28029"></label>
+      <details>
+        <summary>Información de privacidad</summary>
+        <p>Yunior Javier Valenzuela (YJV Clima y Confort) usará tus datos y fotos, con tu consentimiento, para valorar la instalación, preparar el presupuesto y contactar contigo. Se guardan en el correo privado de YJV mediante Google mientras se gestiona la solicitud y durante los plazos legales aplicables.</p>
+        <p>Para acceder, rectificar o borrar tus datos, limitar su tratamiento, solicitar su portabilidad o retirar tu consentimiento, escribe a <a href="mailto:junior643153338@gmail.com">junior643153338@gmail.com</a>. También puedes reclamar ante la AEPD.</p>
+      </details>
+      <label class="consent"><input type="checkbox" required name="consent">He leído la información de privacidad y autorizo el uso de mis datos y fotos para preparar el presupuesto y contactar conmigo.</label>
+      <p id="summary"></p>
+    </section>
+    <p id="status" role="alert"></p>
+    <footer>
+      <button type="button" id="back" hidden>Volver</button>
+      <button type="submit" id="next" disabled>Continuar</button>
+    </footer>
+  </form>
+  <p id="thanks" hidden tabindex="-1">¡Gracias! Hemos recibido los datos y las fotografías. Nuestro equipo revisará tu instalación para prepararte un presupuesto lo más ajustado posible</p>
+</main>
+</body>
+</html>
