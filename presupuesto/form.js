@@ -213,16 +213,18 @@ form.onsubmit = async event => {
   statusLine.textContent = '';
   try {
     await sendRequest();
-    photos.clear();
-    form.reset();
-    form.remove();
-    byId('thanks').hidden = false;
-    byId('thanks').focus();
   } catch {
     form.inert = false;
     setBusy(false);
     statusLine.textContent = 'No hemos podido confirmar el envío. Vuelve a intentarlo o llama al 643 153 338.';
     next.textContent = 'Reintentar';
+    return;
   }
+  photos.clear();
+  form.reset();
+  form.hidden = true;
+  byId('photos').replaceChildren();
+  byId('thanks').hidden = false;
+  byId('thanks').focus();
 };
 next.disabled = false;
